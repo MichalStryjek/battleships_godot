@@ -6,8 +6,6 @@ var dimx : int = 10
 var dimy : int = 10
 var input_settings : Dictionary = {}
 
-
-
 enum mapSizes{
 	SMALL=8,
 	MEDIUM=10,
