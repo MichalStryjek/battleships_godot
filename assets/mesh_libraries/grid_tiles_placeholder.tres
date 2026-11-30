@@ -138,7 +138,6 @@ image = SubResource("Image_05j8h")
 size = Vector3(2, 0.1, 2)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wod6v"]
-load_path = "res://.godot/imported/circle-water-splash-illustration-vector.webp-a017db44b0908ce342015725576bfcc1.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oqwcg"]
 shading_mode = 0
@@ -222,7 +221,6 @@ data = {
 image = SubResource("Image_obd5y")
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ggift"]
-load_path = "res://.godot/imported/grunge-flames.webp-038c41dd56b5d7c79e125943a908265c.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xvgsr"]
 shading_mode = 0

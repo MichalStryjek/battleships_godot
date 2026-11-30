@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bcssx7me1afy4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bedht"]
+
+[node name="Ship" type="Node3D" unique_id=2133193383]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=2130709286]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1256733818]
+shape = SubResource("BoxShape3D_bedht")
+
+[node name="VisualModel" type="Node3D" parent="." unique_id=201235984]
