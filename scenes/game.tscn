@@ -170,5 +170,9 @@ texture = ExtResource("15_ca42v")
 expand_mode = 1
 stretch_mode = 5
 
+[node name="ShipIconGenerator" type="Node" parent="UI/SetupShipUI" unique_id=1533530990]
+
+[node name="SubViewport" type="SubViewport" parent="UI/SetupShipUI/ShipIconGenerator" unique_id=94035047]
+
 [node name="DisplayManager" type="Node" parent="." unique_id=1214971044]
 script = ExtResource("11_kvpfn")
