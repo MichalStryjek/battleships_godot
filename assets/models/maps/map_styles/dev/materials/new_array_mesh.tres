@@ -1,6 +1,7 @@
 [gd_resource type="ArrayMesh" format=3 uid="uid://dn471anox4wa1"]
 
-[ext_resource type="Material" uid="uid://3xvofe387i2a" path="res://assets/materials/water_material_placeholder.tres" id="1_chpiv"]
+[ext_resource type="Material" uid="uid://3xvofe387i2a" path="res://assets/models/maps/map_styles/dev/materials/water_material_placeholder.tres" id="1_chpiv"]
+
 
 [resource]
 _surfaces = [{

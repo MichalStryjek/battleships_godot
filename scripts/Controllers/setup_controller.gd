@@ -6,7 +6,7 @@ var dimx : int = 10
 var dimy : int = 10
 var input_settings : Dictionary = {}
 
-
+enum styles{dev, standard, radar, penpaper, cartoon, whacky, oriental, medival, fantasty, haunted, dog, cat}
 
 enum mapSizes{
 	SMALL=8,
@@ -18,6 +18,13 @@ enum mapSizes{
 ########THIS WILL BE CONFIGURABLE##########
 var number_of_maps_and_players = 4
 ##########################################
+
+## Retrieve local players selected map style.
+func get_player_style():
+	
+	var player_style = styles.dev
+	
+	return (player_style)
 
 
 func provide_match_settings():

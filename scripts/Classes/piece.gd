@@ -7,3 +7,5 @@ enum status {
 	HIT,
 	SUNK
 }
+
+var position: Vector2i

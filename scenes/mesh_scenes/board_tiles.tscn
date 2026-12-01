@@ -1,7 +1,8 @@
 [gd_scene format=4 uid="uid://8oxbgt4h1tt3"]
 
-[ext_resource type="Material" uid="uid://cndlxq6bsn3hs" path="res://assets/materials/wood_material_placeholder.tres" id="1_ns6u7"]
-[ext_resource type="Material" uid="uid://3xvofe387i2a" path="res://assets/materials/water_material_placeholder.tres" id="2_5t4e2"]
+[ext_resource type="Material" uid="uid://cndlxq6bsn3hs" path="res://assets/models/maps/map_styles/dev/materials/wood_material_placeholder.tres" id="1_ns6u7"]
+[ext_resource type="Material" uid="uid://3xvofe387i2a" path="res://assets/models/maps/map_styles/dev/materials/water_material_placeholder.tres" id="2_5t4e2"]
+
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_tsavu"]
 _surfaces = [{

@@ -32,14 +32,24 @@ var generator = map_generator.new()
 
 var target_maps : Array[GridMap]=[]
 var match_parameters :Dictionary = {}
-var local_id
-var board_map : Dictionary = {} #Pairs of logical boards to local graphical maps
+
+## Id used for local display of maps. Local ID is 0 for players map to appear in the correct orientation.
+var local_id : int
+## Players ID on the server/host.
+var remote_id : int
+## Pairs of logical boards to local graphical maps. Allows to identify map states.
+var board_map : Dictionary = {} 
+## How many opponents are there. Important in matchmaking and generating maps.
 var opponents_number
+## How many players succesfully connected to an online match.
 var players_connected
+## Opponents controlled by the computer.
 var computer_opponents : Dictionary = {}
+## Combinations of styles and colors for each player paired to their remote ID.
+var themes : Dictionary = {}
 ################################
 
-#logging tool
+## logging tool
 var logg = logger_tool.new()
 ################################
 
@@ -59,7 +69,7 @@ func _ready() -> void:
 	#Display settings for the application
 	setup_game_window()
 	#####################################################
-	#Generate setup parameters for the match
+	## Generate setup parameters for the match
 	setup_controller.provide_match_settings()
 	setup_controller.assign_settings_to_the_game(match_parameters)
 	opponents_number = match_parameters["number_of_opponents"]
@@ -70,11 +80,19 @@ func _ready() -> void:
 	#Create players
 	initiate_players()
 	#Create logical boards
-	
 	#ATTENTION ASSIGN ID TO MULTIPLAYER PLAYERS HERE #
 	#WARNING PLACEHOLDER FUNCTION WARNING
+
+	#CONNECT PLAYERS () it will connect players and return information if there are still empty spots
 	local_id=0
+	remote_id=0
 	players_connected=0
+	
+	# retrieve customization options from all players
+	# assign colors to players
+	# generate themes (combination of colors and styles)
+	var my_style=setup_controller.get_player_style() #ATTENTION THIS HAS TO BE REVISITED WHEN LOBBY IS IMPLEMENTED
+	var my_theme=0
 	#Players are assigned to boards here as well. Board ID = Player ID
 	#for simplicity
 	initiate_game_boards()
@@ -119,11 +137,13 @@ func setup_dependant_systems() -> void:
 	interaction_controller.setup(camera_controller, highlighter_controller,game_controller,ship_setup_UI)
 	input_manager.setup(camera_controller,interaction_controller,target_maps)
 	game_controller.setup(ship_setup_UI)	
-	
-func setup_game_window():
+
+## Call display manager to assign size of the window
+func setup_game_window() ->void:
 	display_manager.set_window_size()
 
-func initiate_players():
+## Call function in player controller to initiate player objects based on opponents number.
+func initiate_players() -> void:
 	player_controller.initiate_players(opponents_number)
 
 func initiate_game_boards():
@@ -144,7 +164,6 @@ func initiate_artificial_opponents():
 	for i in range(artificial_opponents_to_create):
 		var opp = opponent.new()
 		opp.opponent_id=unassigned_player_ids[i]
-	pass
 
 func begin_game():
 	game_controller.start()

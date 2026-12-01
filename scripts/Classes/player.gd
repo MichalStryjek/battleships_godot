@@ -6,6 +6,7 @@ var assigned_board
 var pieces_set
 var state : PlayerState
 var is_human : IsHuman
+var player_theme : PlayerTheme
 enum PlayerState{
 	
 ALIVE,

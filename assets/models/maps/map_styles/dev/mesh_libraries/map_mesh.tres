@@ -1,7 +1,8 @@
 [gd_resource type="MeshLibrary" format=4 uid="uid://b60snqqsrefn"]
 
-[ext_resource type="Material" uid="uid://cndlxq6bsn3hs" path="res://assets/materials/wood_material_placeholder.tres" id="1_cahej"]
-[ext_resource type="Material" uid="uid://3xvofe387i2a" path="res://assets/materials/water_material_placeholder.tres" id="2_cahej"]
+[ext_resource type="Material" uid="uid://cndlxq6bsn3hs" path="res://assets/models/maps/map_styles/dev/materials/wood_material_placeholder.tres" id="1_cahej"]
+[ext_resource type="Material" uid="uid://3xvofe387i2a" path="res://assets/models/maps/map_styles/dev/materials/water_material_placeholder.tres" id="2_cahej"]
+
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_tsavu"]
 _surfaces = [{

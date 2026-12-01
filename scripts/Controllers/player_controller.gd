@@ -13,6 +13,5 @@ func initiate_players(number_of_opponents):
 		player.state=player.PlayerState.ALIVE
 		player.is_human=Player.IsHuman.NO
 		players[player.player_id]=player
-		
 func get_player(player_id: int) -> Player:
 	return players.get(player_id)

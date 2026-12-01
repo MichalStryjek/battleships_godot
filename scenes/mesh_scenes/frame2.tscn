@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://vae6goxnf7e4"]
 
-[ext_resource type="Material" uid="uid://cndlxq6bsn3hs" path="res://assets/materials/wood_material_placeholder.tres" id="1_1k18d"]
+[ext_resource type="Material" uid="uid://cndlxq6bsn3hs" path="res://assets/models/maps/map_styles/dev/materials/wood_material_placeholder.tres" id="1_1k18d"]
+
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_t73w5"]
 _surfaces = [{
