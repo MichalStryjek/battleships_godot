@@ -89,7 +89,7 @@ func interact_with_grid(grid_result):
 	logg.log_source="INT_GRID"
 	
 	var grid=grid_result.collider
-	var grid_coordinates = get_grid_coordinates(grid_result)	
+	var _grid_coordinates = get_grid_coordinates(grid_result)	
 	logg.log40(grid.name, "Confirming name")
 	logg.log20(get_grid_coordinates(grid_result), "Detected coordinates")	
 	

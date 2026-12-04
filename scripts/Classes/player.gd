@@ -1,7 +1,7 @@
-class_name Player
+class_name LocalPlayer
 extends Node
 
-var player_id
+var player_id : int
 var assigned_board
 var pieces_set
 var state : PlayerState
@@ -21,6 +21,7 @@ enum IsHuman{
 	
 }
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func _init(fID : int, fstate :PlayerState,fis_human : IsHuman):
+	player_id=fID
+	state=fstate
+	is_human=fis_human		
